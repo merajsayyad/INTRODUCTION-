@@ -26,6 +26,7 @@ Learn → Build → Document → Improve → Repeat
 
 ## 🌐 Connect
 
-- Portfolio: [Coming Soon]
+- X(Twitter): https://x.com/Merajsayyad_dev
+- Reddit: https://www.reddit.com/u/merajsayyad/s/WDAzmwbXch
 - LinkedIn: [Coming Soon]
 - Instagram: [Coming Soon]
